@@ -1,0 +1,25 @@
+# 模型文件
+*.h5
+*.keras
+
+# 日志文件
+*.log
+
+# 数据文件
+*.json
+
+# 错误样本报告
+misclassified_samples.txt
+
+# Python缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# TensorFlow缓存
+*.tfevents.*
+checkpoints/
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
